@@ -1,1 +1,14 @@
-Welcome to the EleNa wiki!
+# Requirements:
+- Developer document (2-3 pages): 
+    - Architecture Diagram
+    - Key design elements (e.g., caching, design patterns, A* heuristics)
+         - The search algorithm experimental evaluation would summarize the results in terms of quality of the computed routes (how close to optimal) and performance of the algorithms (in terms of space and time).
+    - test plan/suites
+    - experimental evaluation
+         - The user feedback could be any of the following:
+             - your notes about their comments and suggestions
+             - a brief Google form filled out by the users
+             - SUS survey filled out by the users
+- README: How to build and run
+- Optionally a short user manual
+- Source code (Will be performing a code review)
